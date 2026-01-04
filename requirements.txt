@@ -1,0 +1,8 @@
+transformers
+datasets
+sentence-transformers
+torch
+scikit-learn
+pandas
+numpy
+tqdm
